@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.App" parent="Theme.MaterialComponents.Dark.NoActionBar">
+    <style name="Theme.App" parent="Theme.AppCompat.NoActionBar">
         <item name="colorPrimary">@color/ff_accent</item>
         <item name="colorPrimaryVariant">@color/ff_accent_dark</item>
         <item name="colorOnPrimary">@color/ff_text</item>
