@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "temporada": "OB56 · Felices Fiestas (16 dic 2026 al 1 ene 2027). Verificar en el juego.",
+  "modos": [
+    {"nombre": "Battle Royale", "descripcion": "Modo clásico, hasta 50 jugadores."},
+    {"nombre": "Battle Royale clasificatoria", "descripcion": "Afecta tu patente de BR."},
+    {"nombre": "Duelo de escuadras", "descripcion": "4 contra 4, compras armas con oro por ronda."},
+    {"nombre": "Duelo de escuadras clasificatoria", "descripcion": "Igual que el duelo, pero con patente propia."},
+    {"nombre": "Lobo solitario (Gladiadores)", "descripcion": "Prueba de nivel individual, con su propia clasificatoria."}
+  ],
+  "personajes": [
+    {
+      "id": "sonia",
+      "nombre": "Sonia",
+      "habilidades": {
+        "aguante": "Curación móvil de 125 HP. Fuerte en supervivencia (fuente: OldSchoolClub, verificar).",
+        "rusher": "Pendiente de verificar.",
+        "precision": "Pendiente de verificar."
+      }
+    },
+    {
+      "id": "tatsuya",
+      "nombre": "Tatsuya",
+      "habilidades": {
+        "aguante": "Pendiente de verificar.",
+        "rusher": "+35% de velocidad de disparo y penetración de casco (fuente: OldSchoolClub, verificar).",
+        "precision": "Pendiente de verificar."
+      }
+    },
+    {
+      "id": "chrono",
+      "nombre": "Chrono",
+      "habilidades": {
+        "aguante": "Pendiente de verificar.",
+        "rusher": "Combo Rusher imparable con Alok, Jota y Hayato (fuente: LDShop, verificar).",
+        "precision": "Pendiente de verificar."
+      }
+    }
+  ]
+}

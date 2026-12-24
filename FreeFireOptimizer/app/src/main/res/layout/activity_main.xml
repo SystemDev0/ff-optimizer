@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ff_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FF Optimizer"
+            android:textColor="@color/ff_text"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDevice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/ff_text_secondary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/txtBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card_accent"
+            android:textColor="@color/ff_text"
+            android:textSize="14sp"
+            android:visibility="gone" />
+
+        <TextView
+            style="@style/Label"
+            android:text="Estado del celular" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtRam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/ff_text_soft"
+                android:textSize="13sp" />
+
+            <ProgressBar
+                android:id="@+id/progRam"
+                style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:layout_marginTop="4dp"
+                android:max="100"
+                android:progressBackgroundTint="@color/ff_track"
+                android:progressTint="@color/ff_accent" />
+
+            <TextView
+                android:id="@+id/txtTemp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/ff_text_soft"
+                android:textSize="13sp" />
+
+            <ProgressBar
+                android:id="@+id/progTemp"
+                style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:layout_marginTop="4dp"
+                android:max="100"
+                android:progressBackgroundTint="@color/ff_track"
+                android:progressTint="@color/ff_accent" />
+
+            <TextView
+                android:id="@+id/txtBat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/ff_text_soft"
+                android:textSize="13sp" />
+
+            <ProgressBar
+                android:id="@+id/progBat"
+                style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:layout_marginTop="4dp"
+                android:max="100"
+                android:progressBackgroundTint="@color/ff_track"
+                android:progressTint="@color/ff_accent" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Label"
+            android:text="Consejo principal" />
+
+        <TextView
+            android:id="@+id/txtConsejo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card_accent"
+            android:textColor="@color/ff_text"
+            android:textSize="14sp" />
+
+        <TextView
+            style="@style/Label"
+            android:text="Temporada y modos" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtTemporada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/ff_text"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtModos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:lineSpacingMultiplier="1.2"
+                android:textColor="@color/ff_text_soft"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Label"
+            android:text="Habilidades" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical">
+
+            <Spinner
+                android:id="@+id/spnEstilo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:id="@+id/layoutPersonajes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Label"
+            android:text="Mis sensibilidades" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/edtGeneral"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="General"
+                android:inputType="numberDecimal"
+                android:textColor="@color/ff_text"
+                android:textColorHint="@color/ff_text_secondary" />
+
+            <EditText
+                android:id="@+id/edtMira"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Mira"
+                android:inputType="numberDecimal"
+                android:textColor="@color/ff_text"
+                android:textColorHint="@color/ff_text_secondary" />
+
+            <EditText
+                android:id="@+id/edtMiraPrecision"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Mira de precisión"
+                android:inputType="numberDecimal"
+                android:textColor="@color/ff_text"
+                android:textColorHint="@color/ff_text_secondary" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Guardar sensibilidades" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnRevisar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Revisar mi celular" />
+
+        <Button
+            android:id="@+id/btnEnergia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ajustes de ahorro de energía" />
+
+    </LinearLayout>
+</ScrollView>

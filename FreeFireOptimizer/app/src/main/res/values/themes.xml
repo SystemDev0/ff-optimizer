@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.App" parent="Theme.MaterialComponents.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ff_accent</item>
+        <item name="colorPrimaryVariant">@color/ff_accent_dark</item>
+        <item name="colorOnPrimary">@color/ff_text</item>
+        <item name="colorSecondary">@color/ff_accent</item>
+        <item name="android:colorBackground">@color/ff_background</item>
+        <item name="android:windowBackground">@color/ff_background</item>
+        <item name="android:textColorPrimary">@color/ff_text</item>
+        <item name="android:textColorHint">@color/ff_text_secondary</item>
+        <item name="android:statusBarColor">@color/ff_background</item>
+    </style>
+
+    <style name="Label">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">6dp</item>
+        <item name="android:textColor">@color/ff_text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>
